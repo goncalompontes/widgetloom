@@ -1,0 +1,4 @@
+/build*/
+/subprojects/.wraplock
+/subprojects/imgui_upstream/
+/subprojects/packagecache/

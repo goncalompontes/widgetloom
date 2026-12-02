@@ -1,0 +1,9 @@
+[wrap-git]
+directory = imgui_upstream
+url = https://github.com/ocornut/imgui.git
+revision = f401021d5a5d56fe2304056c391e78f81c8d4b8f
+depth = 1
+patch_directory = imgui_upstream
+
+[provide]
+dependency_names = imgui_upstream

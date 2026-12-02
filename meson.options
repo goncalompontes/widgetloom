@@ -1,0 +1,2 @@
+option('coexistence_test', type : 'boolean', value : false,
+  description : 'Fetch stock Dear ImGui and verify that both cores coexist')
